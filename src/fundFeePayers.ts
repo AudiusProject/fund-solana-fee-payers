@@ -88,12 +88,12 @@ const getBalances = async (connection: Connection, publicKeys: PublicKey[]) =>
 export const fundFeePayers = async ({
   url,
   feePayerAddresses: feePayers,
-  funderKeypair,
+  keypair: funderKeypair,
   target,
 }: {
   url: string;
   target: bigint;
-  funderKeypair: Keypair;
+  keypair: Keypair;
   feePayerAddresses: PublicKey[];
 }) => {
   logger.info(

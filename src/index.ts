@@ -27,7 +27,7 @@ fundCommand.addOption(
 
 fundCommand.addOption(
   new Option(
-    "-f, --funderKeypair <PATH>",
+    "-k, --keypair <PATH>",
     "Path to a JSON file containing the secret key of the funder wallet."
   )
     .argParser((filename) =>
