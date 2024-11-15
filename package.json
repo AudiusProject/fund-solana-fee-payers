@@ -1,0 +1,18 @@
+{
+  "name": "solana-fee-payer-funder",
+  "version": "1.0.0",
+  "description": "Funds fee payer wallets",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@audius/fixed-decimal": "0.1.1",
+    "@solana/web3.js": "1.95.4",
+    "commander": "12.1.0",
+    "pino": "9.5.0",
+    "tsx": "4.19.2"
+  }
+}
