@@ -127,7 +127,8 @@ export const fundFeePayers = async ({
       targetLamports - balanceLamports > BigInt(0)
         ? targetLamports - balanceLamports
         : BigInt(0);
-    if (difference > BigInt(0)) {
+    // 0.1 SOL
+    if (difference > BigInt(100000000)) {
       needed++;
       logger.info(
         {
