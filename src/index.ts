@@ -60,4 +60,7 @@ fundCommand.action(fundFeePayers);
 
 program.addCommand(fundCommand);
 
-program.parseAsync();
+program.parseAsync().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});
