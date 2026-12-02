@@ -179,4 +179,7 @@ export const fundFeePayers = async ({
     },
     "Done."
   );
+  if (failed > 0) {
+    throw new Error(`Failed to fund ${failed} of ${needed} fee payers`);
+  }
 };
